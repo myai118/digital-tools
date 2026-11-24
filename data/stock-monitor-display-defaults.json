@@ -9,6 +9,7 @@
         "0P0000YWCI.SI",
         "AAPL",
         "AMZN",
+        "ANT",
         "D05.SI",
         "GOOGL",
         "GQC0.MU",
@@ -24,7 +25,7 @@
         "U11.SI"
       ],
       "settingsPassword": "index",
-      "savedAt": "2026-11-18T12:23:34.635Z"
+      "savedAt": "2026-11-24T11:40:57.130Z"
     },
     "tools/kwc.html": {
       "visibleTickers": [
