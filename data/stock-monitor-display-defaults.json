@@ -6,6 +6,7 @@
         "0P00006G0B.SI",
         "0P00009VED.SI",
         "0P0000XMS6.SI",
+        "0P0000Y1XJ.SI",
         "0P0000YWCI.SI",
         "AAPL",
         "AMZN",
@@ -25,7 +26,7 @@
         "U11.SI"
       ],
       "settingsPassword": "index",
-      "savedAt": "2026-11-24T11:40:57.130Z"
+      "savedAt": "2026-11-30T14:57:10.256Z"
     },
     "tools/kwc.html": {
       "visibleTickers": [
