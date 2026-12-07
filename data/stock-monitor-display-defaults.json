@@ -31,11 +31,13 @@
     },
     "tools/kwc.html": {
       "visibleTickers": [
+        "0P00006G0K.SI",
         "0P00009VED.SI",
         "0P0000IYVB.SI",
         "0P0000IYVJ.SI",
         "0P0000TZQ7.SI",
         "0P0000Y077.SI",
+        "0P0000Y1XJ.SI",
         "0P0000Z32L.SI",
         "0P0001I7S9.SI",
         "1155.KL",
@@ -65,7 +67,7 @@
         "Z74.SI"
       ],
       "settingsPassword": "kwc",
-      "savedAt": "2026-11-18T01:39:54.309Z"
+      "savedAt": "2026-12-07T15:08:18.399Z"
     },
     "tools/syc.html": {
       "visibleTickers": [],
